@@ -1,0 +1,39 @@
+
+[
+    {
+        "pid": 1001,
+        "pname": "peter england Jacket",
+        "category": "clothing",
+        "price": 4500.2345
+       
+    },
+    {
+        "pid": 1002,
+        "pname": "nike cutshoe",
+        "category": "footwear",
+        "price": 5000.2345
+        
+    },
+    {
+        "pid": 1003,
+        "pname": "dell inspiron",
+        "category": "laptop",
+        "price": 55000.2345
+       
+    },
+    {
+        "pid": 1004,
+        "pname": "samsung galaxy note",
+        "category": "mobile",
+        "price": 17000.2345
+        
+    },
+    {
+        "pid": 1005,
+        "pname": "iphone i7",
+        "category": "mobile",
+        "price": 75000.2345
+       
+    }
+
+]
